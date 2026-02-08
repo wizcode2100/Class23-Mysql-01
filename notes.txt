@@ -1,0 +1,44 @@
+
+=========Database========
+
+1. MySQL
+2. SQLite
+3. MongoDB
+4. PostgressSql
+
+========SQL======
+1. S=Structured
+2. Q=Query
+3. L=Languange
+
+ CRUD = Create, Read, Update, Delete
+
+ Database (school_mgt_system_20)
+ 1. Student (id,name,roll,class,address,blood,image,phone,email)===>These are for Column 
+ 2. Teacher (id,name, phone, designation, address, email)
+ 3. Staffs  (id,name, phone, designation, address, email)
+
+ text format =>
+
+
+ creat====>
+
+ INSERT INTO students (name,roll,class,address,blood,image,phone,email) VALUES('rahim',10, 'six', 'banani,dhaka','B+','rahim.jpg', '+880171198788', 'rahim@email.com')
+
+read===>
+
+SELECT * FROM students;
+SELECT id,name,email FROM students;
+SELECT * FROM students WHERE roll=1;
+SELECT * FROM students WHERE name='Rahim';
+SELECT * FROM students WHERE blood='O+';
+SELECT * FROM students WHERE id=1;
+
+update===>
+
+UPDATE students SET roll=2, class='seven' WHERE id=1;
+
+DELETE FROM students;
+DELETE FROM students WHERE id=1;
+
+
